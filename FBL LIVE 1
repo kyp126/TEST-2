@@ -1,6 +1,10 @@
 
 LIVE,#genre#
 
+ARS-MCI 1,https://edge1-madrid-sprintcdn.r66nv9ed.com/hls2/10/12633/nag04ffdz7rm_x/master.m3u8?t=pw_AWqajl_7IpRTtAYW5V6uvT6VAriNtejrxkFeixX4&s=1796166947&e=10800&f=63166537&srv=1075&asn=&sp=5500&p=0
+ARS-MCI 2,https://edge1-madrid-sprintcdn.r66nv9ed.com/hls2/06/12633/gle10wcwopkx_x/master.m3u8?t=6WFyTRI2gSeWOGxtMFTIHrjcrhckljcOEt0EPTK6kcI&s=1796167013&e=10800&f=63166532&srv=1065&asn=&sp=5500&p=0
+COM-JUV,https://edge1-madrid-sprintcdn.r66nv9ed.com/hls2/04/12633/spzypcunb2z9_x/master.m3u8?t=mrwOdbrzu2EcQzilAT9kz0x1DL2uCXEnjBFiEOWJ_3s&s=1796166880&e=10800&f=63168046&srv=1065&asn=&sp=5500&p=0
+
 
 HOPE,https://fengbao12.com/video/xiwang_bfde96/f3444a4f3c68/index.m3u8
 BEK,https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
