@@ -1,21 +1,8 @@
 
 LIVE,#genre#
-HUL-TOT,https://89bsqs.virelios.live/hls2/jqSQl3xU0xVJd/index_1920x1080.m3u8
-HUL,https://fi-enc-0.vs.zfs-bucket.online/2425/rikrg0bQiLv2/original.mp4
-ATA-GEN,https://s15-s1001604.s1q2105.com/hls/hpaMDOeo5UOOkp2f9RC46Vd62yXejQsk/index_1280x720.m3u8
-ATA,https://fi-enc-0.vs.zfs-bucket.online/2425/Qh6XF3lX7se4/original.mp4
+AVI-RMA,https://s12-s501740.s1q2105.com/hls/rmoSXj0nGJP65pRch1mH5h0F5av5zcn7/index_1280x720.m3u8
+RMA,https://fr-cdn-0-vs.zfs-bucket.online/secure/2425/GrHhPFEdfBel/video.mp4/index.m3u8?server_id=2&expires=1797592414&file_id=GrHhPFEdfBel&md5=07c282775330db7245282a8c7d41d627
 
-
-
-
-
-
-RMA-OSA,https://fi-enc-0.vs.zfs-bucket.online/2425/9lFdjhMFwFx3/original.mp4
-ARS-BOU,https://fr-cdn-0-vs.zfs-bucket.online/secure/2425/MZYG7YsdJcUs/video.mp4/index.m3u8?server_id=2&expires=1797227307&file_id=MZYG7YsdJcUs&md5=4f0b07d3325f563e4ff55083c96435ba
-https://vixstream.app/thumbnails/MZYG7YsdJcUs/thumbnails.m3u8
-ARS,https://s15-s1001604.s1q2105.com/hls/sdhIWMg3o90xXkkRsqgnCPbEBAAuSu9m/index_1280x720.m3u8
-CP-MUN,https://s10-s251300.s1q2105.com/hls/RIpfZqyksmp6pl0q7wepnrgtf9qnTIAV/index_1920x1080.m3u8?token=5af710e5f8efa29a7f39134418fffef0-1797252565-119.234.17.25-9afa1d380cce8f32f85ac8cb8af436e72a7c154ad2dc58539667fa2d66ee03ac
-CP,https://fi-enc-0.vs.zfs-bucket.online/2425/z4DTu5C2uKdO/original.mp4
 
 
 
